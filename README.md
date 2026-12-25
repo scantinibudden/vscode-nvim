@@ -7,6 +7,14 @@ A [Claude Code](https://claude.com/claude-code) skill that sets up Neovim (LazyV
 - Files open ready to type; Ctrl+C / X / V / Z / S; autosave
 - No wrapping, sideways scrolling (trackpad or Shift+wheel), plain line numbers, no scrolling past the end
 
+![Files: explorer on the left, file tabs on top, Files and Changes buttons in the status bar](images/files.png)
+
+*Browsing [asciiquarium-ai](https://github.com/scantinibudden/asciiquarium-ai): click a file in the explorer and it opens in a tab. Changed files are marked in the tree.*
+
+![Changes: changed files on the left, before and after side by side](images/changes.png)
+
+*Clicking **Changes**: every changed file on the left, the file before and after side by side. Here, a bigger castle flag.*
+
 ## Why
 
 In this era, herdr is king and agents are its subjects. For big projects that works well: you hand out the work, watch the agents and step in when one needs you.
