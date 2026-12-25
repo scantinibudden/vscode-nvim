@@ -7,6 +7,14 @@ A [Claude Code](https://claude.com/claude-code) skill that sets up Neovim (LazyV
 - Files open ready to type; Ctrl+C / X / V / Z / S; autosave
 - No wrapping, sideways scrolling (trackpad or Shift+wheel), plain line numbers, no scrolling past the end
 
+## Why
+
+In this era, herdr is king and agents are its subjects. For big projects that works well: you hand out the work, watch the agents and step in when one needs you.
+
+Small personal projects are different. The code is small enough to keep in your head, and it's easier to look at it the VS Code way: a file tree, the file you're on, and a view of what just changed. Leaving the terminal for a separate editor breaks the flow, and a bare terminal editor that wants a shortcut for everything adds friction.
+
+This skill brings that VS Code view into herdr: one tab with the editor on the left and Claude on the right. You click a file to open it, click **Changes** to see what the agent did before and after, and type a line or two when you need to. There are no shortcuts to learn.
+
 ## Install
 
 ```bash
@@ -16,3 +24,7 @@ git clone https://github.com/scantinibudden/vscode-nvim ~/.claude/skills/vscode-
 Then ask Claude Code: "set up vscode-nvim". It installs what is missing (it asks you to run the sudo command), copies the configs and, if you use herdr, opens a tab with the editor and Claude side by side.
 
 To do it by hand, follow [SKILL.md](SKILL.md). The config files are in [`config/`](config), laid out as they go under `~/.config/nvim/`.
+
+## Licence
+
+[MIT](LICENSE)
